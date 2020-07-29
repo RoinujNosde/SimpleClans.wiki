@@ -5,8 +5,13 @@ Clan rivalries can be started by any clan at any time, no request is needed, riv
 You can view a list of all clans and their allies with the `/clan alliances` command, or their rivals with the `/clan rivalries` command.
 
 ## Permissions
+
 `simpleclans.member.ally`: Can use ally chat
+
 `simpleclans.leader.ally`: Can ally his clan with other simpleclans
+
 `simpleclans.leader.rival`: Can start a rivalry with another clan
+
 `simpleclans.anyone.alliances`: Can view alliances by clan
+
 `simpleclans.anyone.rivalries`: Can view rivalries by clan
