@@ -18,6 +18,8 @@ This is a list of commands
 
 ### Members Commands
 
+#### General Commands
+
 |Command|Description|
 |---|---|
 `/clan ff [allow \| auto]`|Toggle personal friendly fire
@@ -28,6 +30,7 @@ This is a list of commands
 `/clan mostkilled`|View serverwide most killed counts
 `/clan fee check`|Check if the fee is enabled and how much is it
 
+#### Chat Commands
 
 |Command|Description|
 |---|---|
@@ -39,6 +42,8 @@ This is a list of commands
 ***
 
 ### Leaders Commands
+
+#### General Commands
 |Command|Description|
 |---|---|
 `/clan description [description]`|Modify the clan''s description
@@ -52,6 +57,8 @@ This is a list of commands
 `/clan war [start \| end] [tag]`|Start or end a war
 `/clan disband`|Disband your clan
 `/clan fee set [amount]`\Set the clan's member fee
+
+#### Rank Commands
 
 |Command|Description|
 |---|---|
