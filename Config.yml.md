@@ -1,23 +1,7 @@
 ### [Latest config.yml](https://github.com/RoinujNosde/SimpleClans/blob/master/src/main/resources/config.yml)
 
-<details>
-<summary>Config.yml</summary>
-
+#### Settings
 ```yml
-safe-civilians: false
-tag:
-    default-color: '8'
-    max-length: 5
-    bracket:
-        color: '8'
-        leader-color: '4'
-        left: ''
-        right: ''
-    min-length: 2
-    separator:
-        color: '8'
-        leader-color: '4'
-        char: ' .'
 settings:
     enable-gui: true
     disable-messages: false
@@ -54,20 +38,27 @@ settings:
     allow-reset-kdr: false
     rejoin-cooldown: 60
     rejoin-cooldown-enabled: false
-kdr-grinding-prevention:
-    enable-max-kills: false
-    max-kills-per-victim: 10
-    enable-kill-delay: false
-    delay-between-kills: 5
-list:
-    size: size
-    kdr: kdr
-    name: name
-    founded: founded
-    active: active
-    asc: asc
-    desc: desc
-    default: kdr
+```
+
+#### tags
+```yml
+tag:
+    default-color: '8'
+    max-length: 5
+    bracket:
+        color: '8'
+        leader-color: '4'
+        left: ''
+        right: ''
+    min-length: 2
+    separator:
+        color: '8'
+        leader-color: '4'
+        char: ' .'
+```
+
+#### commands
+```yml
 commands:
     more: more
     ally: ally
@@ -77,6 +68,32 @@ commands:
     global: global
     clan_chat: "."
     force-priority: true
+```
+
+#### kdr-grinding-prevention
+```yml
+kdr-grinding-prevention:
+    enable-max-kills: false
+    max-kills-per-victim: 10
+    enable-kill-delay: false
+    delay-between-kills: 5
+```
+
+#### list
+```yml
+list:
+    size: size
+    kdr: kdr
+    name: name
+    founded: founded
+    active: active
+    asc: asc
+    desc: desc
+    default: kdr
+```
+
+#### economy
+```yml
 economy:
     creation-price: 100.0
     purchase-clan-create: false
@@ -104,11 +121,19 @@ economy:
     upkeep-enabled: false
     multiply-upkeep-by-clan-size: false
     charge-upkeep-only-if-member-fee-enabled: true
+```
+
+#### kill-weights
+```yml
 kill-weights:
     rival: 2.0
     civilian: 0.0
     neutral: 1.0
     deny-same-ip-kills: false
+```
+
+#### clan
+```yml
 clan:
     homebase-teleport-wait-secs: 10
     homebase-can-be-set-only-once: true
@@ -124,6 +149,11 @@ clan:
     ff-on-by-default: false
     min-length: 2
     min-size-to-set-ally: 3
+```
+
+#### tasks
+
+```yml
 tasks:
     collect-upkeep:
         hour: 1
@@ -134,6 +164,10 @@ tasks:
     collect-fee:
         hour: 1
         minute: 0
+```
+
+#### page
+```yml
 page:
     untrusted-color: '8'
     clan-name-color: b
@@ -143,6 +177,10 @@ page:
     leader-color: '4'
     separator: '-'
     size: 100
+```
+
+#### clanchat
+```yml
 clanchat:
     enable: true
     tag-based-clan-chat: false
@@ -152,16 +190,28 @@ clanchat:
     leader-color: '4'
     trusted-color: 'f'
     member-color: '7'
+```
+
+#### request
+```yml
 request:
     message-color: b
     ask-frequency-secs: 60
     max-asks-per-request: 1440
+```
+
+#### bb
+```yml
 bb:
     color: e
     accent-color: '8'
     show-on-login: true
     size: 6
     login-size: 6
+```
+
+#### allychat
+```yml
 allychat:
     enable: true
     format: "&b[Ally Chat] &4<%clan%&4> <%nick-color%%player%&4> %rank%: &b%message%"
@@ -169,10 +219,18 @@ allychat:
     leader-color: '4'
     trusted-color: 'f'
     member-color: '7'
+```
+
+#### purge
+```yml
 purge:
     inactive-player-data-days: 30
     inactive-clan-days: 7
     unverified-clan-days: 2
+```
+
+#### mysql
+```yml
 mysql:
     username: ''
     host: localhost
@@ -180,15 +238,21 @@ mysql:
     enable: false
     password: ''
     database: ''
+```
+
+#### permissions
+```yml
 permissions:
   auto-group-groupname: true
   YourClanNameHere:
   - test.permission
+```
+
+#### performance
+```yml
 performance:
   save-periodically: true
   save-interval: 10
   use-threads: true
   use-bungeecord: false
 ```
-
-</details>
