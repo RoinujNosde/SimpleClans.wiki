@@ -1,4 +1,4 @@
-Home
+[Home](https://github.com/RoinujNosde/SimpleClans/wiki)
 
 How to Setup
 
