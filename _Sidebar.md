@@ -1,5 +1,7 @@
+Home
+
 How to Setup
 
-Permissions
+[Permissions](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions)
 
 Commands
