@@ -1,3 +1,8 @@
+### [Latest config.yml](https://github.com/RoinujNosde/SimpleClans/blob/master/src/main/resources/config.yml)
+
+<details>
+<summary>Config.yml</summary>
+
 ```yml
 safe-civilians: false
 tag:
@@ -185,3 +190,5 @@ performance:
   use-threads: true
   use-bungeecord: false
 ```
+
+</details>
