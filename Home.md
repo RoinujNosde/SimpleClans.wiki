@@ -16,6 +16,15 @@
   * [Admin Nodes](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#admin-nodes)
 
 ### [Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands)
+* [Anyone Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#anyone-commands)
+* [Member Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#member-commands)
+  * [General Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#general-commands)
+  * [Chat Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#chat-commands)
+* [Leader Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#leader-commands)
+  * [General Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#general-commands-1)
+  * [Rank Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#general-rank)
+* [Mod Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#mod-commands)
+* [Admin Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#admin-commands)
 * [Clan Alliances and Rivalries](https://github.com/RoinujNosde/SimpleClans/wiki/Clan-Alliances-and-Rivalries)
 * [Ranks with permissions](https://github.com/RoinujNosde/SimpleClans/wiki/Ranks-with-permissions)
 
