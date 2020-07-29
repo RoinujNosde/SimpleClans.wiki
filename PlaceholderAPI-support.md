@@ -1,13 +1,13 @@
 ### Available placeholders
 | Placeholder | Result | Description |
 | --- | --- | --- |
-%simpleclans_neutral_kills%
-%simpleclans_rival_kills%
-%simpleclans_civilian_kills%
-%simpleclans_total_kills%
-%simpleclans_weighted_kills%
-%simpleclans_deaths%
-%simpleclans_kdr%
+%simpleclans_neutral_kills%|INTEGER
+%simpleclans_rival_kills%|INTEGER
+%simpleclans_civilian_kills%|INTEGER
+%simpleclans_total_kills%|INTEGER
+%simpleclans_weighted_kills%|INTEGER
+%simpleclans_deaths%|INTEGER
+%simpleclans_kdr%|FLOAT
 %simpleclans_in_clan%|BOOLEAN (YES/NO)
 %simpleclans_is_leader%|BOOLEAN (YES/NO)
 %simpleclans_is_trusted%|BOOLEAN (YES/NO)
@@ -26,8 +26,8 @@
 %simpleclans_inactive_days%
 %simpleclans_lastseen%
 %simpleclans_lastseendays%
-%simpleclans_tag%
-%simpleclans_tag_label%
+%simpleclans_tag%|STRING|lowerscored Clan tag without color
+%simpleclans_tag_label%|STRING|Clan tag with correct mayus, color and at the end &c
 %simpleclans_rank%
 %simpleclans_rank_displayname%
 %simpleclans_clanchat_player_color%
