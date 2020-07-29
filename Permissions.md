@@ -8,6 +8,7 @@
 ## Individual Nodes:
 (You don't need to add these as they are all included if you've already added the node groups (above). They are only included here as reference in case you want to toggle a couple of them off individually. Then you can just drop those in, set to false, along with the node groups.)
 
+### Anyone Nodes:
 `simpleclans.anyone.*`: Permissions for anyone\
 `simpleclans.anyone.alliances`: Can view alliances by clan\
 `simpleclans.anyone.leaderboard`: Can view the leaderboard\
@@ -17,6 +18,7 @@
 `simpleclans.anyone.rivalries`: Can view rivalries by clan\
 `simpleclans.anyone.roster`: Can veiw a clan's member list
 
+### Member Nodes:
 `simpleclans.member.*`: Permissions for those who can be clan members\
 `simpleclans.member.abstain`: Can abstain\
 `simpleclans.member.accept`: Can accept\
@@ -42,6 +44,7 @@
 `simpleclans.member.toggle.bb`: Can toggle bb on/off\
 `simpleclans.member.fee-check`: allows the member to check how much is the fee and if it's enabled
 
+### Leader Nodes:
 `simpleclans.leader.*`: Permissions for those who can be clan leaders\
 `simpleclans.leader.fee`: allows the user to toggle the fee and set its value\
 `simpleclans.leader.ally`: Can ally his clan with other simpleclans\
@@ -71,6 +74,7 @@
 `simpleclans.leader.settrust`: Can set trust levels for members\
 `simpleclans.leader.war`: Can start wars\
 
+### Mod Nodes:
 `simpleclans.mod.*`: Permissions for moderators\
 `simpleclans.mod.ban`: Can ban players from the entire plugin\
 `simpleclans.mod.bypass`: Can bypass restrictions\
@@ -84,6 +88,7 @@
 `simpleclans.mod.unban`: Can unban players from the entire plugin\
 `simpleclans.mod.verify`: Can verify simpleclans
 
+### Admin Nodes:
 `simpleclans.admin.purge`: Can purge a player\
 `simpleclans.admin.demote`: Can demote a player back to member\
 `simpleclans.admin.*`: Permissions for admins\
