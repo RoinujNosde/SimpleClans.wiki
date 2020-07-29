@@ -43,7 +43,12 @@ This is a list of commands
 
 ### Leaders Commands
 
+#### [Clan Alliances and Rivalries](https://github.com/RoinujNosde/SimpleClans/wiki/Clan-Alliances-and-Rivalries)
+
+#### [Ranks with permissions](https://github.com/RoinujNosde/SimpleClans/wiki/Ranks-with-permissions)
+
 #### General Commands
+
 |Command|Description|
 |---|---|
 `/clan description [description]`|Modify the clan''s description
@@ -79,8 +84,3 @@ This is a list of commands
 ***
 
 ### Admin Commands
-
-***
-
-### [Clan Alliances and Rivalries](https://github.com/RoinujNosde/SimpleClans/wiki/Clan-Alliances-and-Rivalries)
-### [Ranks with permissions](https://github.com/RoinujNosde/SimpleClans/wiki/Ranks-with-permissions)
