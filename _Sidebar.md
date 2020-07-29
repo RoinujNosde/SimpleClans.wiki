@@ -1,4 +1,4 @@
-### [Home](https://github.com/RoinujNosde/SimpleClans/wiki)
+### [Home [WIP]](https://github.com/RoinujNosde/SimpleClans/wiki)
 
 ### [How to Setup](https://github.com/RoinujNosde/SimpleClans/wiki/How-to-Setup)
 * [Config.yml](https://github.com/RoinujNosde/SimpleClans/wiki/Config.yml)
