@@ -25,10 +25,10 @@
 * [Leader Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#leader-commands)
   * [General Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#general-commands-1)
   * [Rank Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#rank-commands)
-* [Clan Alliances and Rivalries](https://github.com/RoinujNosde/SimpleClans/wiki/Clan-Alliances-and-Rivalries)
-* [Ranks with permissions](https://github.com/RoinujNosde/SimpleClans/wiki/Ranks-with-permissions)
 * [Mod Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#mod-commands)
 * [Admin Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#admin-commands)
+* [Clan Alliances and Rivalries](https://github.com/RoinujNosde/SimpleClans/wiki/Clan-Alliances-and-Rivalries)
+* [Ranks with permissions](https://github.com/RoinujNosde/SimpleClans/wiki/Ranks-with-permissions)
 
 ### [Other](https://github.com/RoinujNosde/SimpleClans/wiki/Other)
 * [SimpleClans API example](https://github.com/RoinujNosde/SimpleClans/wiki/SimpleClans-API-example)
