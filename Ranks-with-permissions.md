@@ -17,7 +17,7 @@ Ex.: A rank can handle invites (`invite` permission), another takes care of mode
 
 ***
 
-## Rank Commands
+## Ranks Commands
 
 |Command|Description|
 |--|--|
