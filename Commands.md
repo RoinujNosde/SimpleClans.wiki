@@ -61,22 +61,17 @@ This is a list of commands
 `/clan clanff [allow \| block]`|Toggle clan''s friendly fire
 `/clan war [start \| end] [tag]`|Start or end a war
 `/clan disband`|Disband your clan
-`/clan fee set [amount]`\Set the clan's member fee
-
-#### Rank Commands
-
-|Command|Description|
-|---|---|
-`/clan rank create`|Create a rank
-`/clan rank assign [player] [rank]`|Assign rank to a member
-`/clan rank unassign [player]`|Unassign a member from a rank
-`/clan rank delete [rank]`|Delete a rank
-`/clan rank list`|List the ranks
-`/clan rank setdisplayname [rank] [displayname]`|Set a rank displayname
-`/clan rank permissions`|List the available permissions
-`/clan rank permissions [rank]`|List the permissions of the rank
-`/clan rank permissions [rank] add [permission]`|Add a permission to the rank
-`/clan rank permissions [rank] remove [permission]`|Remove a permission from the rank
+`/clan fee set [amount]`|Set the clan's member fee
+`/clan rank create [rank]`|creates a rank with this name
+`/clan rank setdisplayname [rank] [displayname]`|sets the display name of the rank (it can be more than one word and colored)
+`/clan rank assign [player] [rank]`|assigns a user to a rank
+`/clan rank unassign [player]`|unassigns a user from a rank
+`/clan rank delete [rank]`|deletes a rank
+`/clan rank list`|lists the clan's ranks
+`/clan rank permissions`|lists the available permissions for ranks
+`/clan rank permissions [rank]`|lists the rank's permissions
+`/clan rank permissions [rank] add [permission]`|adds a permission to the rank
+`/clan rank permissions [rank] remove [permission]`|removes a permission from the rank
 ***
 
 ### Mod Commands
