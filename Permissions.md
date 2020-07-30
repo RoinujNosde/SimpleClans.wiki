@@ -1,9 +1,11 @@
 ## SuperPerms Node Groups:
-`simpleclans.mod.*`: Permissions for moderators\
-`simpleclans.anyone.*`: Permissions for anyone\
-`simpleclans.member.*`: Permissions for those who can be clan members\
-`simpleclans.leader.*`: Permissions for those who can be clan leaders\
-`simpleclans.admin.*`: Permissions for admins
+|Permission|Description|
+|--|--|
+|`simpleclans.anyone.*`|Permissions for anyone|
+|`simpleclans.member.*`|Permissions for those who can be clan members|
+|`simpleclans.leader.*`|Permissions for those who can be clan leaders|
+|`simpleclans.mod.*`|Permissions for moderators|
+|`simpleclans.admin.*`|Permissions for admins|
 
 ## Individual Nodes:
 (You don't need to add these as they are all included if you've already added the node groups (above). They are only included here as reference in case you want to toggle a couple of them off individually. Then you can just drop those in, set to false, along with the node groups.)
