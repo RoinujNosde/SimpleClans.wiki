@@ -47,8 +47,6 @@ This is a list of commands
 
 #### [Ranks with permissions](https://github.com/RoinujNosde/SimpleClans/wiki/Ranks-with-permissions)
 
-#### General Commands
-
 |Command|Description|
 |---|---|
 `/clan description [description]`|Modify the clan''s description
