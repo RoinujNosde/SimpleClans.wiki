@@ -92,6 +92,8 @@
 |`simpleclans.mod.disband`|Can disband any clan|
 |`simpleclans.mod.globalff`|Can turn off global friendly fire protection|
 |`simpleclans.mod.home`|Can set other clan's home|
+|`simpleclans.mod.staffgui`|Can open the staff gui|
+|`simpleclans.mod.place`|Can manually place players in clans|
 |`simpleclans.mod.keep-items`|Can keep items when teleporting home|
 |`simpleclans.mod.mostkilled`|Can view his and other's clans mostkilled|
 |`simpleclans.mod.nohide`|Messages from these players cannot be hidden via chat commands|
