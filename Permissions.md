@@ -48,7 +48,7 @@
 |`simpleclans.member.roster`|Can view his own clan's member list|
 |`simpleclans.member.stats`|Can view his simpleclans stats|
 |`simpleclans.member.toggle.bb`|Can toggle bb on/off|
-|`simpleclans.member.fee-check`|allows the member to check how much is the fee and if it's enabled
+|`simpleclans.member.fee-check`|Allows the member to check how much is the fee and if it's enabled
 
 ### Leader Nodes:
 |Permission|Description|
@@ -65,6 +65,7 @@
 |`simpleclans.leader.invite`|Can invite players into his clan|
 |`simpleclans.leader.kick`|Can kick players form his clan|
 |`simpleclans.leader.modtag`|Can modify his clan's tag|
+|`simpleclans.leader.coloredtag`|Can use color codes in tags|
 |`simpleclans.leader.promotable`|Can be promoted to clan leader|
 |`simpleclans.leader.promote`|Can promote players to clan leaders|
 |`simpleclans.leader.rank.assign`|Can assign a rank to a user|
