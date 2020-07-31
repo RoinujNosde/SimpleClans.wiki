@@ -1,3 +1,26 @@
+# Welcome to the SimpleClans wiki
+
+Here you will find a complete set of documentation for the plugin, including installation, configuration, permissions and usage for SimpleClans.
+
+## Support
+
+`1) The Wiki`
+
+You should always check this wiki carefully for the answer to your question! Even if it seems hidden, it may be here!
+
+`2) The Discord`
+
+If the wiki does not have your answer, feel free to join [the discord](https://discord.gg/CkNwgdE) server to ask for help.
+
+## Bugs and Suggestions
+
+`Issue Tracker`
+
+If you believe you have found a bug with the plugin, feel free to make an issue on the the [issue tracker!](https://github.com/RoinujNosde/SimpleClans/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)\
+Bugs will be looked into and addressed at the earliest opportunity.
+
+## Wiki Summary
+
 ### [How to Setup](https://github.com/RoinujNosde/SimpleClans/wiki/How-to-Setup)
 * [Config.yml](https://github.com/RoinujNosde/SimpleClans/wiki/Config.yml)
 * [Editing the plugin's messages](https://github.com/RoinujNosde/SimpleClans/wiki/Editing-the-plugin's-messages)
