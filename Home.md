@@ -1,6 +1,6 @@
-# Welcome to the SimpleClans wiki
+# Welcome to the SimpleClans Wiki
 
-Here you will find a complete set of documentation for the plugin, including installation, configuration, permissions and usage for SimpleClans.
+Here you will find a complete set of documentation including installation, configuration, permissions and usage for SimpleClans.
 
 ## Support
 
