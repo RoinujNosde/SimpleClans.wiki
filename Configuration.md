@@ -5,25 +5,25 @@
 <Please note that the configuration does not automatically update when new options are added.
 The default options are used if nothing is found in the file.>
 
-* General Settings
-* Tags Format
-* General Commands
-* List Commands
-* KDR Grinding Prevention
-* Economy
-* Kill Weights
-* Clan Settings
-* Tasks 
-* Pages
-* Clan Chat
-* Ally Chat
-* BB
-* Request
-* Permission
-* mySQL
-* Purge
-* Perfomance
-* Safe Civilians
+* [`General Settings`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#general-settings)
+* [`Tags Format`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#tags-format)
+* [`General Commands`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#general-commads)
+* [`List Commands`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#list-commands)
+* [`KDR Grinding Prevention`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#kdr-griding-prevention)
+* [`Economy`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#economy)
+* [`Kill Weights`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#kill-weights)
+* [`Clan Settings`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#clan-settigns)
+* [`Tasks`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#tasks)
+* [`Pages`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#pages)
+* [`Clan Chat`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#clan-chat)
+* [`Ally Chat`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#ally-chat)
+* [`BB`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#bb)
+* [`Request`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#request)
+* [`Permission`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#permission)
+* [`mySQL`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#mysql)
+* [`Purge`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#purge)
+* [`Perfomance`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#performance)
+* [`Safe Civilians`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#safe-civilians)
 
 ***
 
