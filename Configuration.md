@@ -14,7 +14,7 @@ The default options are used if nothing is found in the file.>
 * [`Kill Weights`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#kill-weights)
 * [`Clan Settings`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#clan-settigns)
 * [`Tasks`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#tasks)
-* [`Pages`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#pages)
+* [`Page`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#page)
 * [`Clan Chat`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#clan-chat)
 * [`Ally Chat`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#ally-chat)
 * [`BB`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#bb)
@@ -80,19 +80,19 @@ settings:
     use-colorcode-from-prefix-for-name: true
     display-chat-tags: true
     unrivable-clans:
-   ` - admin
-   ` - staff
-   ` - mod
+    - admin
+    - staff
+    - mod
     show-unverified-on-list: false
     blacklisted-worlds: []
     banned-players: []
     disallowed-tags:
-   ` - vip
-   ` - clan
+    - vip
+    - clan
     language: en
     language-per-player: false
     disallowed-tag-colors:
-   ` - '4'
+    - '4'
     server-name: '&4SimpleClans'
     new-clan-verification-required: true
     allow-regroup-command: true
