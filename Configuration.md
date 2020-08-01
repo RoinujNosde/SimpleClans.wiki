@@ -2,8 +2,8 @@
 
 [The main configuration file for SimpleClans can be found here.](https://github.com/RoinujNosde/SimpleClans/blob/master/src/main/resources/config.yml)
 
-Please note that the configuration does not automatically update when new options are added.\
-The default options are used if nothing is found in the file.
+<Please note that the configuration does not automatically update when new options are added.
+The default options are used if nothing is found in the file.>
 
 * General Settings
 * Tags Format
