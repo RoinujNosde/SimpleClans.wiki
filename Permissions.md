@@ -1,12 +1,12 @@
 ## Permissions Summary
 
-* `SuperPerms Nodes`
-* `Individual Nodes`
-  * `Anyone Nodes`
-  * `Member Nodes`
-  * `Leader Nodes`
-  * `Mod Nodes`
-  * `Admin Nodes`
+* [`SuperPerms Nodes`](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#superperms-nodes)
+* [`Individual Nodes`](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#individual-nodes)
+  * [`Anyone Nodes`](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#anyone-nodes)
+  * [`Member Nodes`](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#member-nodes)
+  * [`Leader Nodes`](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#leader-nodes)
+  * [`Mod Nodes`](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#mod-nodes)
+  * [`Admin Nodes`](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#admin-nodes)
 
 ## SuperPerms Nodes
 
