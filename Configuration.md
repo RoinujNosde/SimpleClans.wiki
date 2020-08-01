@@ -1,8 +1,66 @@
-### [Latest config.yml](https://github.com/RoinujNosde/SimpleClans/blob/master/src/main/resources/config.yml)
+[The main configuration file for SimpleClans can be found here.](https://github.com/RoinujNosde/SimpleClans/blob/master/src/main/resources/config.yml)\
+Please note that the configuration does not automatically update when new options are added. The default options are used if nothing is found in the file.
 
-#### Settings
+# Configuration Summary
+
+* General Settings
+* Tags Settings
+* General Commands
+* List Commands
+* KDR Grinding Prevention
+* Economy
+* Kill Weights
+* Clan Settings
+* Tasks 
+* Pages
+* Clan Chat
+* Ally Chat
+* BB
+* Request
+* Permission
+* mySQL
+* Purge
+* Perfomance
+
+***
+
+### General Settings
+
+* `enable-gui` - Enables the GUI
+* `disable-messages` - 
+* `tameable-mobs-sharing` - 
+* `teleport-blocks` - 
+* `teleport-home-on-spawn` - 
+* `drop-items-on-clan-home` - 
+* `keep-items-on-clan-home` - 
+* `item-list` - 
+* `show-debug-info` - 
+* `mchat-integration` - 
+* `enable-auto-groups` - 
+* `chat-compatibility-mode` - 
+* `rival-limit-percent` - 
+* `use-colorcode-from-prefix-for-name` - 
+* `display-chat-tags` - 
+* `unrivable-clans` - 
+* `show-unverified-on-list` - 
+* `blacklisted-worlds` - 
+* `banned-players` - 
+* `disallowed-tags` - 
+* `language` - 
+* `language-per-player` - 
+* `disallowed-tag-colors` - 
+* `server-name` - 
+* `new-clan-verification-required` - 
+* `allow-regroup-command` - 
+* `allow-reset-kdr` - 
+* `rejoin-cooldown` - 
+* `rejoin-cooldown-enabled` - 
+
+#### Exemple:
+
 ```yml
 settings:
+    # Enables the GUI
     enable-gui: true
     disable-messages: false
     tameable-mobs-sharing: false
@@ -40,7 +98,12 @@ settings:
     rejoin-cooldown-enabled: false
 ```
 
-#### tags
+***
+
+### Tags Settings
+
+#### Exemple:
+
 ```yml
 tag:
     default-color: '8'
@@ -57,7 +120,12 @@ tag:
         char: ' .'
 ```
 
-#### commands
+***
+
+### General Commands
+
+#### Exemple:
+
 ```yml
 commands:
     more: more
@@ -70,7 +138,12 @@ commands:
     force-priority: true
 ```
 
-#### kdr-grinding-prevention
+***
+
+### KDR Grinding Prevention
+
+#### Exemple:
+
 ```yml
 kdr-grinding-prevention:
     enable-max-kills: false
@@ -79,7 +152,12 @@ kdr-grinding-prevention:
     delay-between-kills: 5
 ```
 
-#### list
+***
+
+### List Commands
+
+#### Exemple:
+
 ```yml
 list:
     size: size
@@ -92,7 +170,12 @@ list:
     default: kdr
 ```
 
-#### economy
+***
+
+### Economy
+
+#### Exemple:
+
 ```yml
 economy:
     creation-price: 100.0
@@ -123,7 +206,12 @@ economy:
     charge-upkeep-only-if-member-fee-enabled: true
 ```
 
-#### kill-weights
+***
+
+### Kill Weights
+
+#### Exemple:
+
 ```yml
 kill-weights:
     rival: 2.0
@@ -132,7 +220,12 @@ kill-weights:
     deny-same-ip-kills: false
 ```
 
-#### clan
+***
+
+### Clan Settings
+
+#### Exemple:
+
 ```yml
 clan:
     homebase-teleport-wait-secs: 10
@@ -151,7 +244,12 @@ clan:
     min-size-to-set-ally: 3
 ```
 
-#### tasks
+***
+
+### Tasks
+
+#### Exemple:
+
 
 ```yml
 tasks:
@@ -166,7 +264,12 @@ tasks:
         minute: 0
 ```
 
-#### page
+***
+
+### Page
+
+#### Exemple:
+
 ```yml
 page:
     untrusted-color: '8'
@@ -179,7 +282,12 @@ page:
     size: 100
 ```
 
-#### clanchat
+***
+
+### Clan Chat
+
+#### Exemple:
+
 ```yml
 clanchat:
     enable: true
@@ -192,7 +300,12 @@ clanchat:
     member-color: '7'
 ```
 
-#### request
+***
+
+### Request
+
+#### Exemple:
+
 ```yml
 request:
     message-color: b
@@ -200,7 +313,12 @@ request:
     max-asks-per-request: 1440
 ```
 
-#### bb
+***
+
+### BB
+
+#### Exemple:
+
 ```yml
 bb:
     color: e
@@ -210,7 +328,12 @@ bb:
     login-size: 6
 ```
 
-#### allychat
+***
+
+### Ally Chat
+
+#### Exemple:
+
 ```yml
 allychat:
     enable: true
@@ -221,7 +344,12 @@ allychat:
     member-color: '7'
 ```
 
-#### purge
+***
+
+### Purge Data
+
+#### Exemple:
+
 ```yml
 purge:
     inactive-player-data-days: 30
@@ -229,7 +357,19 @@ purge:
     unverified-clan-days: 2
 ```
 
-#### mysql
+***
+
+### mySQL Settings
+
+* `username` - 
+* `host` - 
+* `port` - 
+* `enable` - 
+* `password` - 
+* `database` - 
+
+#### Exemple:
+
 ```yml
 mysql:
     username: ''
@@ -240,7 +380,12 @@ mysql:
     database: ''
 ```
 
-#### permissions
+***
+
+### Permissions
+
+#### Ecemple:
+
 ```yml
 permissions:
   auto-group-groupname: true
@@ -248,7 +393,17 @@ permissions:
   - test.permission
 ```
 
-#### performance
+***
+
+### Performance
+
+* `save-periodically` - 
+* `save-interval` - 
+* `use-threads` - 
+* `use-bungeecord` - 
+
+#### Exemple:
+
 ```yml
 performance:
   save-periodically: true
