@@ -17,7 +17,7 @@ The default options are used if nothing is found in the file.>
 * [`Page`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#page)
 * [`Clan Chat`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#clan-chat)
 * [`Ally Chat`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#ally-chat)
-* [`BB`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#bb)
+* [`Bulletin Board`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#bulletin-board)
 * [`Request`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#request)
 * [`Permission`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#permission)
 * [`mySQL`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#mysql)
@@ -433,7 +433,7 @@ request:
 
 ***
 
-### BB
+### Bulletin Board
 
 * `color` - 
 * `accent-color` - 
