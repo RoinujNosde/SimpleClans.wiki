@@ -1,9 +1,16 @@
-## Commands
+## Commands Summary
+> Required arguments are marked with `[argument]`\
+> Optional arguments are marked with `(argument)`
 
-This is a list of commands
-
-- Required arguments are marked with `[argument]`.
-- Optional arguments are marked with `(argument)`.
+* [`Anyone Commands`](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#anyone-commands)
+* [`Members Commands`](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#members-commands)
+  * [`General Commands`](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#general-commands)
+  * [`Chat Commands`](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#chat-commands)
+* [`Leaders Commands`](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#leaders-commands)
+  * [`Clan Alliances and Rivalries`](https://github.com/RoinujNosde/SimpleClans/wiki/Clan-Alliances-and-Rivalries)
+  * [`Ranks with permissions`](https://github.com/RoinujNosde/SimpleClans/wiki/Ranks-with-permissions)
+* [`Mod Commands`](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#mod-commands)
+* [`Admin Commands`](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#admin-commands)
 
 ***
 
