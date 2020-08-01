@@ -23,7 +23,7 @@ Bugs will be looked into and addressed at the earliest opportunity.
 
 ### [How to Setup](https://github.com/RoinujNosde/SimpleClans/wiki/How-to-Setup)
 * [Configuration](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration)
-* [Editing the plugin's messages](https://github.com/RoinujNosde/SimpleClans/wiki/Editing-the-plugin's-messages)
+* [Translation](https://github.com/RoinujNosde/SimpleClans/wiki/Translation)
 * [Member Fee](https://github.com/RoinujNosde/SimpleClans/wiki/Member-Fee)
 * [Clan Upkeep](https://github.com/RoinujNosde/SimpleClans/wiki/Clan-Upkeep)
 * [Displaying the clan tag below the player's name (tag)](https://github.com/RoinujNosde/SimpleClans/wiki/Displaying-the-clan-tag-below-the-player's-name-(tag))
