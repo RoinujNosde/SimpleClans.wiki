@@ -1,4 +1,15 @@
-## SuperPerms Node Groups:
+## Permissions Summary
+
+* `SuperPerms Nodes`
+* `Individual Nodes`
+  * `Anyone Nodes`
+  * `Member Nodes`
+  * `Leader Nodes`
+  * `Mod Nodes`
+  * `Admin Nodes`
+
+## SuperPerms Nodes
+
 |Permission|Description|
 |--|--|
 |`simpleclans.anyone.*`|Permissions for anyone|
@@ -7,10 +18,12 @@
 |`simpleclans.mod.*`|Permissions for moderators|
 |`simpleclans.admin.*`|Permissions for admins|
 
-## Individual Nodes:
+## Individual Nodes
+
 (You don't need to add these as they are all included if you've already added the node groups (above). They are only included here as reference in case you want to toggle a couple of them off individually. Then you can just drop those in, set to false, along with the node groups.)
 
-### Anyone Nodes:
+### Anyone Nodes
+
 |Permission|Description|
 |--|--|
 |`simpleclans.anyone.*`|Permissions for anyone|
@@ -22,7 +35,8 @@
 |`simpleclans.anyone.rivalries`|Can view rivalries by clan|
 |`simpleclans.anyone.roster`|Can veiw a clan's member list
 
-### Member Nodes:
+### Member Nodes
+
 |Permission|Description|
 |--|--|
 |`simpleclans.member.*`|Permissions for those who can be clan members|
@@ -50,7 +64,8 @@
 |`simpleclans.member.toggle.bb`|Can toggle bb on/off|
 |`simpleclans.member.fee-check`|Allows the member to check how much is the fee and if it's enabled
 
-### Leader Nodes:
+### Leader Nodes
+
 |Permission|Description|
 |--|--|
 |`simpleclans.leader.*`|Permissions for those who can be clan leaders|
@@ -84,6 +99,7 @@
 |`simpleclans.leader.war`|Can start wars|
 
 ### Mod Nodes:
+
 |Permission|Description|
 |--|--|
 |`simpleclans.mod.*`|Permissions for moderators|
@@ -102,6 +118,7 @@
 |`simpleclans.mod.verify`|Can verify simpleclans
 
 ### Admin Nodes:
+
 |Permission|Description|
 |--|--|
 |`simpleclans.admin.purge`|Can purge a player|
