@@ -1,12 +1,12 @@
+# Configuration Summary
+
 [The main configuration file for SimpleClans can be found here.](https://github.com/RoinujNosde/SimpleClans/blob/master/src/main/resources/config.yml)
 
 Please note that the configuration does not automatically update when new options are added.\
 The default options are used if nothing is found in the file.
 
-# Configuration Summary
-
 * General Settings
-* Tags Settings
+* Tags Format
 * General Commands
 * List Commands
 * KDR Grinding Prevention
@@ -23,6 +23,7 @@ The default options are used if nothing is found in the file.
 * mySQL
 * Purge
 * Perfomance
+* Safe Civilians
 
 ***
 
@@ -79,19 +80,19 @@ settings:
     use-colorcode-from-prefix-for-name: true
     display-chat-tags: true
     unrivable-clans:
-    - admin
-    - staff
-    - mod
+   ` - admin
+   ` - staff
+   ` - mod
     show-unverified-on-list: false
     blacklisted-worlds: []
     banned-players: []
     disallowed-tags:
-    - vip
-    - clan
+   ` - vip
+   ` - clan
     language: en
     language-per-player: false
     disallowed-tag-colors:
-    - '4'
+   ` - '4'
     server-name: '&4SimpleClans'
     new-clan-verification-required: true
     allow-regroup-command: true
@@ -102,9 +103,23 @@ settings:
 
 ***
 
-### Tags Settings
+### Tags Format
+
 
 #### Exemple:
+
+* `default-color` - 
+* `max-length` - 
+* `bracket` - 
+  * `color` - 
+  * `leader-color` - 
+  * `left` - 
+  * `right` - 
+* `min-length` - 
+* `separator` - 
+  * `color` - 
+  * `leader-color` - 
+  * `char` - 
 
 ```yml
 tag:
@@ -126,6 +141,15 @@ tag:
 
 ### General Commands
 
+* `more` - 
+* `ally` - 
+* `clan` - 
+* `accept` - 
+* `deny` - 
+* `global` - 
+* `clan_chat` - 
+* `force-priority` - 
+
 #### Exemple:
 
 ```yml
@@ -144,6 +168,11 @@ commands:
 
 ### KDR Grinding Prevention
 
+* `enable-max-kills` - 
+* `max-kills-per-victim` - 
+* `enable-kill-delay` - 
+* `delay-between-kills` - 
+
 #### Exemple:
 
 ```yml
@@ -157,6 +186,15 @@ kdr-grinding-prevention:
 ***
 
 ### List Commands
+
+* `size` - 
+* `kdr` - 
+* `name` - 
+* `founded` - 
+* `active` - 
+* `asc` - 
+* `desc` - 
+* `default` - 
 
 #### Exemple:
 
@@ -175,6 +213,33 @@ list:
 ***
 
 ### Economy
+
+* `creation-price` - 
+* `purchase-clan-create` - 
+* `verification-price` - 
+* `purchase-clan-verify` - 
+* `invite-price` - 
+* `purchase-clan-invite` - 
+* `home-teleport-price` - 
+* `purchase-home-teleport` - 
+* `home-teleport-set-price` - 
+* `purchase-home-teleport-set` - 
+* `home-regroup-price` - 
+* `purchase-home-regroup` - 
+* `unique-tax-on-regroup` - 
+* `issuer-pays-regroup` - 
+* `money-per-kill` - 
+* `money-per-kill-kdr-multipier` - 
+* `purchase-reset-kdr` - 
+* `reset-kdr-price` - 
+* `purchase-member-fee-set` - 
+* `member-fee-set-price` - 
+* `member-fee-enabled` - 
+* `max-member-fee` - 
+* `upkeep` - 
+* `upkeep-enabled` - 
+* `multiply-upkeep-by-clan-size` - 
+* `charge-upkeep-only-if-member-fee-enabled` - 
 
 #### Exemple:
 
@@ -212,6 +277,11 @@ economy:
 
 ### Kill Weights
 
+* `rival` - 
+* `civilian` - 
+* `neutral` - 
+* `deny-same-ip-kills` - 
+
 #### Exemple:
 
 ```yml
@@ -225,6 +295,21 @@ kill-weights:
 ***
 
 ### Clan Settings
+
+* `homebase-teleport-wait-secs` - 
+* `homebase-can-be-set-only-once` - 
+* `min-size-to-set-rival` - 
+* `max-length` - 
+* `max-description-length` - 
+* `min-description-length` - 
+* `max-members` - 
+* `confirmation-for-promote` - 
+* `trust-members-by-default` - 
+* `confirmation-for-demote` - 
+* `percentage-online-to-demote` - 
+* `ff-on-by-default` - 
+* `min-length` - 
+* `min-size-to-set-ally` - 
 
 #### Exemple:
 
@@ -250,8 +335,17 @@ clan:
 
 ### Tasks
 
-#### Exemple:
+* `collect-upkeep` - 
+  * `hour` - 
+  * `minute` - 
+* `collect-upkeep-warning` - 
+  * `hour` - 
+  * `minute` - 
+* `collect-fee` - 
+  * `hour` - 
+  * `minute` - 
 
+#### Exemple:
 
 ```yml
 tasks:
@@ -269,6 +363,15 @@ tasks:
 ***
 
 ### Page
+
+* `untrusted-color` - 
+* `clan-name-color` - 
+* `subtitle-color` - 
+* `headings-color` - 
+* `trusted-color` - 
+* `leader-color` - 
+* `separator` - 
+* `size` - 
 
 #### Exemple:
 
@@ -288,6 +391,15 @@ page:
 
 ### Clan Chat
 
+* `enable` - 
+* `tag-based-clan-chat` - 
+* `announcement-color` - 
+* `format` - 
+* `rank` - 
+* `leader-color:` - 
+* `trusted-color` - 
+* `member-color` - 
+
 #### Exemple:
 
 ```yml
@@ -306,6 +418,10 @@ clanchat:
 
 ### Request
 
+* `message-color` - 
+* `ask-frequency-secs` - 
+* `max-asks-per-request` - 
+
 #### Exemple:
 
 ```yml
@@ -318,6 +434,12 @@ request:
 ***
 
 ### BB
+
+* `color` - 
+* `accent-color` - 
+* `show-on-login` - 
+* `size` - 
+* `login-size` - 
 
 #### Exemple:
 
@@ -334,6 +456,13 @@ bb:
 
 ### Ally Chat
 
+* `enable` - 
+* `format` - 
+* `rank` - 
+* `leader-color` - 
+* `trusted-color` - 
+* `member-color` - 
+
 #### Exemple:
 
 ```yml
@@ -349,6 +478,10 @@ allychat:
 ***
 
 ### Purge Data
+
+* `inactive-player-data-days` - 
+* `inactive-clan-days` - 
+* `unverified-clan-days` - 
 
 #### Exemple:
 
@@ -385,8 +518,9 @@ mysql:
 ***
 
 ### Permissions
+* `auto-group-groupname` - 
 
-#### Ecemple:
+#### Exemple:
 
 ```yml
 permissions:
@@ -412,4 +546,16 @@ performance:
   save-interval: 10
   use-threads: true
   use-bungeecord: false
+```
+
+***
+
+### Safe Civilians
+
+* `safe-civilians` - 
+
+#### Exemple:
+
+```yml
+safe-civilians: false
 ```
