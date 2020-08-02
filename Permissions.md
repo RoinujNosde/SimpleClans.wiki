@@ -1,5 +1,4 @@
-## Permissions Summary
-
+## Permissions Index
 * [`SuperPerms Nodes`](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#superperms-nodes)
 * [`Individual Nodes`](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#individual-nodes)
   * [`Anyone Nodes`](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#anyone-nodes)
