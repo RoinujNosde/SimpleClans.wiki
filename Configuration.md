@@ -1,4 +1,4 @@
-# Configuration Summary
+# Configuration Index
 
 [The main configuration file for SimpleClans can be found here.](https://github.com/RoinujNosde/SimpleClans/blob/master/src/main/resources/config.yml)
 
