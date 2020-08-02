@@ -1,4 +1,8 @@
-# Welcome to the SimpleClans Wiki
+<p align="center">
+  <img src="https://i.imgur.com/cKLHjIn.png" alt="SimpleClans">
+</p>
+
+# Welcome to the SimpleClans Wiki!
 
 Here you will find a complete set of documentation including installation, configuration, permissions and usage for SimpleClans.
 
