@@ -1,11 +1,14 @@
 ## Plugins needed
+
 - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
 - [TAB](https://www.spigotmc.org/resources/tab-1-5-x-1-15-x-free-version.57806/) (you can use a different tablist plugin, as long as it supports PlaceholderAPI)
 
 ## Step by step
+
 1. Open TAB's config and edit the Groups section adding `%simpleclans_clan_color_tag%` to `belowname` :\
 For example:
-```
+
+```yml
   _OTHER_:
     tabprefix: "%vault-prefix% "
     tagprefix: "%vault-prefix% "
