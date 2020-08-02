@@ -6,7 +6,17 @@ Ex.: A rank can handle invites (`invite` permission), another takes care of mode
 
 ***
 
-### Suggestions of ranks
+## Ranks Summary
+
+* [`Suggestions of ranks`](https://github.com/RoinujNosde/SimpleClans/wiki/Ranks-with-permissions#suggestions-of-ranks)
+* [`Ranks Commands`](https://github.com/RoinujNosde/SimpleClans/wiki/Ranks-with-permissions#ranks-commands)
+* [`Available permissions for ranks`](https://github.com/RoinujNosde/SimpleClans/wiki/Ranks-with-permissions#available-permissions-for-ranks)
+* [`Permissions to use the rank commands`](https://github.com/RoinujNosde/SimpleClans/wiki/Ranks-with-permissions#permissions-to-use-the-rank-commands)
+
+***
+
+## Suggestions of ranks
+
 
 |Ranks|Description|Permission|
 |--|--|:--:|
@@ -18,6 +28,7 @@ Ex.: A rank can handle invites (`invite` permission), another takes care of mode
 ***
 
 ## Ranks Commands
+<center>
 
 |Command|Description|
 |--|--|
