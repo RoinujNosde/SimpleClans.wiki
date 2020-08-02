@@ -8,6 +8,8 @@
   * [`Mod Nodes`](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#mod-nodes)
   * [`Admin Nodes`](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#admin-nodes)
 
+***
+
 ## SuperPerms Nodes
 
 |Permission|Description|
@@ -17,6 +19,8 @@
 |`simpleclans.leader.*`|Permissions for those who can be clan leaders|
 |`simpleclans.mod.*`|Permissions for moderators|
 |`simpleclans.admin.*`|Permissions for admins|
+
+***
 
 ## Individual Nodes
 
@@ -34,6 +38,8 @@
 |`simpleclans.anyone.profile`|Can view a clan's profile|
 |`simpleclans.anyone.rivalries`|Can view rivalries by clan|
 |`simpleclans.anyone.roster`|Can veiw a clan's member list
+
+***
 
 ### Member Nodes
 
@@ -63,6 +69,8 @@
 |`simpleclans.member.stats`|Can view his simpleclans stats|
 |`simpleclans.member.toggle.bb`|Can toggle bb on/off|
 |`simpleclans.member.fee-check`|Allows the member to check how much is the fee and if it's enabled
+
+***
 
 ### Leader Nodes
 
@@ -98,7 +106,9 @@
 |`simpleclans.leader.settrust`|Can set trust levels for members|
 |`simpleclans.leader.war`|Can start wars|
 
-### Mod Nodes:
+***
+
+### Mod Nodes
 
 |Permission|Description|
 |--|--|
@@ -117,7 +127,9 @@
 |`simpleclans.mod.unban`|Can unban players from the entire plugin|
 |`simpleclans.mod.verify`|Can verify simpleclans
 
-### Admin Nodes:
+***
+
+### Admin Nodes
 
 |Permission|Description|
 |--|--|
