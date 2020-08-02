@@ -1,4 +1,4 @@
-## Commands Summary
+## Commands Index
 > Required arguments are marked with `[argument]`\
 > Optional arguments are marked with `(argument)`
 
