@@ -59,7 +59,7 @@ The default options are used if nothing is found in the file.>
 * `rejoin-cooldown` - 
 * `rejoin-cooldown-enabled` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 settings:
@@ -106,7 +106,7 @@ settings:
 ### Tags Format
 
 
-#### Exemple:
+#### Example
 
 * `default-color` - 
 * `max-length` - 
@@ -150,7 +150,7 @@ tag:
 * `clan_chat` - 
 * `force-priority` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 commands:
@@ -173,7 +173,7 @@ commands:
 * `enable-kill-delay` - 
 * `delay-between-kills` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 kdr-grinding-prevention:
@@ -196,7 +196,7 @@ kdr-grinding-prevention:
 * `desc` - 
 * `default` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 list:
@@ -241,7 +241,7 @@ list:
 * `multiply-upkeep-by-clan-size` - 
 * `charge-upkeep-only-if-member-fee-enabled` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 economy:
@@ -282,7 +282,7 @@ economy:
 * `neutral` - 
 * `deny-same-ip-kills` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 kill-weights:
@@ -311,7 +311,7 @@ kill-weights:
 * `min-length` - 
 * `min-size-to-set-ally` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 clan:
@@ -345,7 +345,7 @@ clan:
   * `hour` - 
   * `minute` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 tasks:
@@ -373,7 +373,7 @@ tasks:
 * `separator` - 
 * `size` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 page:
@@ -400,7 +400,7 @@ page:
 * `trusted-color` - 
 * `member-color` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 clanchat:
@@ -422,7 +422,7 @@ clanchat:
 * `ask-frequency-secs` - 
 * `max-asks-per-request` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 request:
@@ -441,7 +441,7 @@ request:
 * `size` - 
 * `login-size` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 bb:
@@ -463,7 +463,7 @@ bb:
 * `trusted-color` - 
 * `member-color` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 allychat:
@@ -483,7 +483,7 @@ allychat:
 * `inactive-clan-days` - 
 * `unverified-clan-days` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 purge:
@@ -503,7 +503,7 @@ purge:
 * `password` - 
 * `database` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 mysql:
@@ -520,7 +520,7 @@ mysql:
 ### Permissions
 * `auto-group-groupname` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 permissions:
@@ -538,7 +538,7 @@ permissions:
 * `use-threads` - 
 * `use-bungeecord` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 performance:
@@ -554,7 +554,7 @@ performance:
 
 * `safe-civilians` - 
 
-#### Exemple:
+#### Example
 
 ```yml
 safe-civilians: false
