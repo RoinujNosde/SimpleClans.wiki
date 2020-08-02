@@ -1,3 +1,5 @@
+# Displaying the clan tag below the player's name (tag)
+
 ## Plugins needed
 
 - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
