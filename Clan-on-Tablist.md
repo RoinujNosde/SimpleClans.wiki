@@ -1,3 +1,5 @@
+# Displaying the clan tag on the tablist
+
 ## Plugins needed
 
 - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
