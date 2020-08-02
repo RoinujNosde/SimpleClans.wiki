@@ -63,7 +63,6 @@ The default options are used if nothing is found in the file.>
 
 ```yml
 settings:
-    # Enables the GUI
     enable-gui: true
     disable-messages: false
     tameable-mobs-sharing: false
