@@ -35,4 +35,4 @@
 ### [Other](https://github.com/RoinujNosde/SimpleClans/wiki/Other)
 * [SimpleClans API Example](https://github.com/RoinujNosde/SimpleClans/wiki/SimpleClans-API-Example)
 * [PlaceholderAPI Support](https://github.com/RoinujNosde/SimpleClans/wiki/PlaceholderAPI-Support)
-* [SimpleClans and Land Claims Plugins](https://github.com/RoinujNosde/SimpleClans/wiki/SimpleClans-and-Land-Claims-Plugins)
+* [Land Claims Plugins](https://github.com/RoinujNosde/SimpleClans/wiki/SimpleClans-and-Land-Claims-Plugins)
