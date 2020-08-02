@@ -19,7 +19,7 @@
 |Command|Description|
 |---|---|
 `/clan create`|Create a new clan
-`/clan list [order by] [asc \| desc]`|Lists all clans - (order by: name/size/kdr/founded/active)
+`/clan list (order by) (asc \| desc)`|Lists all clans - (order by: name/size/kdr/founded/active)
 
 ***
 
