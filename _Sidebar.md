@@ -5,8 +5,8 @@
 * [[Translation]]
 * [[Member Fee]]
 * [[Clan Upkeep]]
-* [Clan Below Player's Name](https://github.com/RoinujNosde/SimpleClans/wiki/Displaying-the-clan-tag-below-the-player's-name-(tag))
-* [Clan on Tablist](https://github.com/RoinujNosde/SimpleClans/wiki/Displaying-the-clan-tag-on-the-tablist)
+* [[Clan Below Player's Name]]
+* [[Clan on Tablist]]
 
 ### [Permissions](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions)
 * [SuperPerms Node Groups](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#superperms-node-groups)
