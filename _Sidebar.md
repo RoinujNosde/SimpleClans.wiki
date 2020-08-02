@@ -1,6 +1,6 @@
-### [Home [WIP]](https://github.com/RoinujNosde/SimpleClans/wiki)
+## [Home [WIP]](https://github.com/RoinujNosde/SimpleClans/wiki)
 
-### [[How to Setup]]
+## [[How to Setup]]
 * [[Configuration]]
 * [[Translation]]
 * [[Member Fee]]
@@ -8,7 +8,7 @@
 * [[Clan Below Player's Name]]
 * [[Clan on Tablist]]
 
-### [Permissions](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions)
+## [Permissions](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions)
 * [SuperPerms Node Groups](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#superperms-node-groups)
 * [Individual Nodes](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#individual-nodes)
   * [Anyone Nodes](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#anyone-nodes)
@@ -17,7 +17,7 @@
   * [Mod Nodes](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#mod-nodes)
   * [Admin Nodes](https://github.com/RoinujNosde/SimpleClans/wiki/Permissions#admin-nodes)
 
-### [Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands)
+## [Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands)
 * [Anyone Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#anyone-commands)
 * [Member Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#member-commands)
   * [General Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Commands#general-commands)
@@ -32,7 +32,7 @@
   * [Available Permissions for Ranks](https://github.com/RoinujNosde/SimpleClans/wiki/Ranks-with-permissions#available-permissions-for-ranks)
   * [Permissions to use the Rank Commands](https://github.com/RoinujNosde/SimpleClans/wiki/Ranks-with-permissions#permissions-to-use-the-rank-commands)
 
-### [Other](https://github.com/RoinujNosde/SimpleClans/wiki/Other)
+## [Other](https://github.com/RoinujNosde/SimpleClans/wiki/Other)
 * [SimpleClans API Example](https://github.com/RoinujNosde/SimpleClans/wiki/SimpleClans-API-Example)
 * [PlaceholderAPI Support](https://github.com/RoinujNosde/SimpleClans/wiki/PlaceholderAPI-Support)
 * [Land Claims Plugins](https://github.com/RoinujNosde/SimpleClans/wiki/SimpleClans-and-Land-Claims-Plugins)
