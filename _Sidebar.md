@@ -33,6 +33,6 @@
   * [Permissions to use the rank commands](https://github.com/RoinujNosde/SimpleClans/wiki/Ranks-with-permissions#permissions-to-use-the-rank-commands)
 
 ### [Other](https://github.com/RoinujNosde/SimpleClans/wiki/Other)
-* [SimpleClans API example](https://github.com/RoinujNosde/SimpleClans/wiki/SimpleClans-API-example)
-* [PlaceholderAPI support](https://github.com/RoinujNosde/SimpleClans/wiki/PlaceholderAPI-support)
-* [Giving clan members access to GriefPrevention lands](https://github.com/RoinujNosde/SimpleClans/wiki/Giving-clan-members-access-to-GriefPrevention-lands)
+* [SimpleClans API Example](https://github.com/RoinujNosde/SimpleClans/wiki/SimpleClans-API-Example)
+* [PlaceholderAPI Support](https://github.com/RoinujNosde/SimpleClans/wiki/PlaceholderAPI-Support)
+* [SimpleClans and Land Claims Plugins](https://github.com/RoinujNosde/SimpleClans/wiki/SimpleClans-and-Land-Claims-Plugins)
