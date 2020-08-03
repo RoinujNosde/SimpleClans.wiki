@@ -30,7 +30,7 @@ The default options are used if nothing is found in the file.>
 ### General Settings
 
 * `enable-gui` - Enables the GUI
-* `disable-messages` - 
+* `disable-messages` - This will disable broadcasts from the plugin such as "Clan created", "Clan disbanded", etc
 * `tameable-mobs-sharing` - 
 * `teleport-blocks` - 
 * `teleport-home-on-spawn` - 
@@ -58,6 +58,10 @@ The default options are used if nothing is found in the file.>
 * `allow-reset-kdr` - 
 * `rejoin-cooldown` - 
 * `rejoin-cooldown-enabled` - 
+* `min-to-verify` - The clan must have this amount of members to get verified (moderators can bypass this)
+* `ranking-type` - Valid options: ORDINAL and DENSE\
+DENSE: if players have the same KDR, they will have the same rank position. Ex.: 12234\
+ORDINAL: Every player will have a different rank position. Ex.: 12345
 
 #### Example
 
@@ -98,6 +102,8 @@ settings:
     allow-reset-kdr: false
     rejoin-cooldown: 60
     rejoin-cooldown-enabled: false
+    min-to-verify: 1
+    ranking-type: DENSE
 ```
 
 ***
@@ -523,7 +529,7 @@ mysql:
 
 ```yml
 permissions:
-  auto-group-groupname: true
+  auto-group-groupname: false
   YourClanNameHere:
   - test.permission
 ```
@@ -532,9 +538,9 @@ permissions:
 
 ### Performance
 
-* `save-periodically` - 
-* `save-interval` - 
-* `use-threads` - 
+* `save-periodically` - The plugin will save its data periodically as opposed to right away, **RECOMMENDED** to set it true
+* `save-interval` - The interval **in minutes** in which changes are written to the database
+* `use-threads` - The plugin will not use the main thread to connect with the database if this is true, **RECOMMENDED** to set it true
 * `use-bungeecord` - 
 
 #### Example
@@ -551,7 +557,7 @@ performance:
 
 ### Safe Civilians
 
-* `safe-civilians` - 
+* `safe-civilians` - Civilians are safe from PvP, even civilian vs civilian combat is disabled
 
 #### Example
 
