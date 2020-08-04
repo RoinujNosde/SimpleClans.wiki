@@ -9,7 +9,7 @@
 * [`KDR Grinding Prevention`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#kdr-griding-prevention)
 * [`Economy`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#economy)
 * [`Kill Weights`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#kill-weights)
-* [`Clan Settings`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#clan-settigns)
+* [`Clan Settings`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#clan-settings)
 * [`Tasks`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#tasks)
 * [`Page`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#page)
 * [`Clan Chat`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#clan-chat)
