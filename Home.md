@@ -10,7 +10,7 @@ Here you will find a complete set of documentation including installation, confi
 
 `1) The Wiki`
 
-You should always check [this wiki](https://github.com/RoinujNosde/SimpleClans/wiki#index) carefully for the answer to your question! Even if it seems hidden, it may be here!
+You should always check this wiki carefully for the answer to your question! Even if it seems hidden, it may be here!
 
 `2) The Discord`
 
