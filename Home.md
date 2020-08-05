@@ -29,7 +29,7 @@ If the wiki does not have your answer, feel free to join [the discord](https://d
 If you believe you have found a bug with the plugin, feel free to make an issue on the the [issue tracker!](https://github.com/RoinujNosde/SimpleClans/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)\
 Bugs will be looked into and addressed at the earliest opportunity.
 
-## Wiki Summary
+## Index
 
 ### [[How to Setup]]
 * [[Configuration]]
