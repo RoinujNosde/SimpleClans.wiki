@@ -1,7 +1,7 @@
 ## [Home [WIP]](https://github.com/RoinujNosde/SimpleClans/wiki)
-* [[Support]]
-* [[Bugs and Suggestions]]
-* [[Index]]
+* [Support](https://github.com/RoinujNosde/SimpleClans/wiki#support)
+* [Bugs and Suggestions](https://github.com/RoinujNosde/SimpleClans/wiki#bugs-and-suggestions)
+* [Index](https://github.com/RoinujNosde/SimpleClans/wiki#index)
 
 ## [[How to Setup]]
 * [[Configuration]]
