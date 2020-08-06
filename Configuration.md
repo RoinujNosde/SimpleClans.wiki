@@ -17,8 +17,8 @@
 * [`Bulletin Board`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#bulletin-board)
 * [`Request`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#request)
 * [`Permission`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#permission)
-* [`mySQL`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#mysql)
-* [`Purge`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#purge)
+* [`mySQL Settings`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#mysql-settings)
+* [`Purge Data`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#purge-data)
 * [`Perfomance`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#performance)
 * [`Safe Civilians`](https://github.com/RoinujNosde/SimpleClans/wiki/Configuration#safe-civilians)
 
